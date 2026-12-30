@@ -17,3 +17,17 @@ def print_elements(numbers):
 print_elements(li)
 print_elements(li)
 '''
+'''
+# to find the factorial of a number
+def factorial(n):
+    result = 1
+
+    for i in range(1, n + 1):
+        result = result * i
+
+    print(f"Factorial is {result}")
+
+num = int(input("Enter a number: "))
+factorial(num)
+'''
+
