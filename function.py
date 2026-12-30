@@ -31,3 +31,10 @@ num = int(input("Enter a number: "))
 factorial(num)
 '''
 
+'''# to convert inr into npr
+def convert(amt):
+    amt=amt*1.6
+    print("The amount in NPR is: ", amt)
+amount=int(input("Enter the total amount of money in INR: "))
+convert(amount)
+'''
