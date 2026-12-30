@@ -7,8 +7,7 @@ I'm learning Python from the basics and exploring different Python libraries.
 - Python Fundamentals
 - Functions
 - NumPy
-- NumPy Arrays
-- Array Operations
+
 
 ## Goal
 
