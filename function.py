@@ -39,7 +39,7 @@ amount=int(input("Enter the total amount of money in INR: "))
 convert(amount)
 '''
 
-# to find odd or even
+'''# to find odd or even
 
 def odd_even(num):
     if num%2==0:
@@ -48,4 +48,4 @@ def odd_even(num):
         print(num," is odd.")
 
 num=int(input("Enter any number: "))
-odd_even(num)
+odd_even(num)'''
