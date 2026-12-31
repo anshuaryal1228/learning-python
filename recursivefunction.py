@@ -21,3 +21,16 @@ def fact(num):
 a= fact(num)
 print("Factorial= ",a)
 '''
+'''
+# to ccalculate the sum of 1st n natural numbers:
+
+def cal_sum(num):
+    if num==0:
+        return 0
+    elif num==1:
+        return 1
+    else:
+        return num+cal_sum(num-1)
+a=cal_sum(3)
+print(a)
+'''
