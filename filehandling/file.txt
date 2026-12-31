@@ -1,0 +1,14 @@
+'''
+f= open("File name", "read mode")
+r= open a file for reading
+w= open a file for writing/ truncating
+x= create a file and open for writing
+a= open a file for writing, appending to the end
+b= binary File
+t= text mode
++= open a file for updating(read and write)
+'''
+
+f.read()=> reads whole file
+f.readline()=> reads line by line
+f.read(5)=> reads only 5 characters of a file(space included)

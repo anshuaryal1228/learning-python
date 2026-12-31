@@ -1,0 +1,5 @@
+f= open("file.txt", "r")
+z= f.read()
+print(z)
+print(type(z))
+f.close()
