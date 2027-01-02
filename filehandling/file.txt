@@ -12,3 +12,7 @@ t= text mode
 f.read()=> reads whole file
 f.readline()=> reads line by line
 f.read(5)=> reads only 5 characters of a file(space included)
+r+ modema content haru override hunxa(fileko start dekhi word haru replace garxa)
+w+ modema content haru truncate hunxa(sab contents hatxa ani khali filema write garna milxa)
+
+WITH use garda f.close() use granapardaina
